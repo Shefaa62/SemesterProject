@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="See real trail, nature, people, culture, and campsite moments from Adventure Trails Hikes.">
+  <title>Gallery | Adventure Trails Hikes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="gallery">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <a class="brand brand-logo-link" href="index.html" aria-label="Adventure Trails Hikes home">
+      <img class="brand-mark-img" src="assets/images/logo-adventure-trails-hikes-mark.webp" alt="">
+      <span class="brand-name">Adventure Trails Hikes</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span></span><span></span><span></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" data-nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="hikes.html">Hikes</a>
+      <a href="sustainability.html">Sustainability</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="nav-cta">Get Started</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-intro">
+      <p class="eyebrow">The world through our boots</p>
+      <h1>Epic views, shared meals, fireside stories, and quiet miles.</h1>
+      <p>Browse moments from the landscapes and communities that shape our routes.</p>
+    </section>
+
+    <section class="section no-top">
+      <div class="chip-group" data-gallery-filters aria-label="Filter gallery">
+        <button class="chip is-active" type="button" data-filter="all">All</button>
+        <button class="chip" type="button" data-filter="nature">Nature</button>
+        <button class="chip" type="button" data-filter="culture">Culture</button>
+        <button class="chip" type="button" data-filter="people">People</button>
+        <button class="chip" type="button" data-filter="campsites">Campsites</button>
+      </div>
+
+      <div class="gallery-grid" data-gallery>
+        <button class="gallery-item tall" type="button" data-theme="nature" data-src="assets/images/pexels-souvenirpixels-1598073.jpg" data-caption="Waterfall route near a high mountain forest">
+          <img src="assets/images/pexels-souvenirpixels-1598073.jpg" alt="A waterfall spilling into a cold river below a cliff">
+          <span>Nature</span>
+        </button>
+        <button class="gallery-item" type="button" data-theme="people" data-src="assets/images/mountaineering-455338_640.jpg" data-caption="A solo hiker descending a green mountain trail">
+          <img src="assets/images/mountaineering-455338_640.jpg" alt="A hiker with a backpack walking down a stone trail">
+          <span>People</span>
+        </button>
+        <button class="gallery-item wide" type="button" data-theme="nature" data-src="assets/images/zoshua-colah-XLc-YibwAqc-unsplash.jpg" data-caption="Warm sandstone route under clear desert sky">
+          <img src="assets/images/zoshua-colah-XLc-YibwAqc-unsplash.jpg" alt="Desert sandstone formations under a blue sky">
+          <span>Nature</span>
+        </button>
+        <button class="gallery-item" type="button" data-theme="culture" data-src="assets/images/pexels-lureofadventure-10771740.jpg" data-caption="Patches and pins from parks visited along the route">
+          <img src="assets/images/pexels-lureofadventure-10771740.jpg" alt="Travel patches pinned to a green backpack">
+          <span>Culture</span>
+        </button>
+        <button class="gallery-item tall" type="button" data-theme="people" data-src="assets/images/tourist-4400871_640.jpg" data-caption="Quiet forest miles between village stays">
+          <img src="assets/images/tourist-4400871_640.jpg" alt="A hiker walking down a forest road">
+          <span>People</span>
+        </button>
+        <button class="gallery-item" type="button" data-theme="campsites" data-src="assets/images/boots-4417595_640.jpg" data-caption="Trail boots drying beside camp at the end of a long day">
+          <img src="assets/images/boots-4417595_640.jpg" alt="Worn hiking boots resting outdoors">
+          <span>Campsites</span>
+        </button>
+        <button class="gallery-item wide" type="button" data-theme="nature" data-src="assets/images/pexels-alexmoliski-32290301.jpg" data-caption="Canyon trail light before the evening descent">
+          <img src="assets/images/pexels-alexmoliski-32290301.jpg" alt="A canyon trail between warm rock walls">
+          <span>Nature</span>
+        </button>
+        <button class="gallery-item" type="button" data-theme="campsites" data-src="assets/images/adventure-5975751_640.webp" data-caption="Camp gear ready for a low-waste overnight stop">
+          <img src="assets/images/adventure-5975751_640.webp" alt="Outdoor adventure gear arranged before a hike">
+          <span>Campsites</span>
+        </button>
+        <button class="gallery-item" type="button" data-theme="culture" data-src="assets/images/cleo-stracuzza-2cKYyd1Flns-unsplash.jpg" data-caption="Shared regional details from a cultural route">
+          <img src="assets/images/cleo-stracuzza-2cKYyd1Flns-unsplash.jpg" alt="A warm outdoor landscape with travel details">
+          <span>Culture</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" data-lightbox hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <figure class="lightbox-panel" role="dialog" aria-modal="true" aria-label="Gallery image preview">
+      <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close image preview">Close</button>
+      <img src="" alt="" data-lightbox-image>
+      <figcaption data-lightbox-caption></figcaption>
+    </figure>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-main">
+        <div class="footer-brand-block">
+          <a class="footer-logo-link" href="index.html" aria-label="Adventure Trails Hikes home">
+            <img class="footer-logo" src="assets/images/logo-adventure-trails-hikes-lockup.webp" alt="Adventure Trails Hikes">
+          </a>
+          <p>Guided cultural treks for adventurous, values-driven travelers.</p>
+        </div>
+        <div class="footer-columns">
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <h2>Explore</h2>
+            <a href="about.html">About</a>
+            <a href="hikes.html">Hikes</a>
+            <a href="sustainability.html">Eco Promise</a>
+            <a href="gallery.html">Gallery</a>
+          </nav>
+          <div class="footer-contact">
+            <h2>Start Planning</h2>
+            <p>Questions, bookings, volunteer ideas, or press requests.</p>
+            <a class="footer-cta" href="contact.html">Contact the Team</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Adventure Trails Hikes</span>
+        <span>Small-group cultural trekking, built with local guides.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

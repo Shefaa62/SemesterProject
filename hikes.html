@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse guided hiking trips by region, month, and country with Adventure Trails Hikes.">
+  <title>Hikes | Adventure Trails Hikes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="hikes">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <a class="brand brand-logo-link" href="index.html" aria-label="Adventure Trails Hikes home">
+      <img class="brand-mark-img" src="assets/images/logo-adventure-trails-hikes-mark.webp" alt="">
+      <span class="brand-name">Adventure Trails Hikes</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span></span><span></span><span></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" data-nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="hikes.html">Hikes</a>
+      <a href="sustainability.html">Sustainability</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="nav-cta">Get Started</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-intro">
+      <p class="eyebrow">Choose your next adventure</p>
+      <h1>Alpine peaks, lush forests, desert dunes, and cultural routes.</h1>
+      <p>Each hike includes local guides, traditional meals, cultural performances, and clear safety planning.</p>
+    </section>
+
+    <section class="section no-top">
+      <form class="filter-bar" data-trip-filters aria-label="Filter hikes">
+        <label>
+          Region
+          <select name="region">
+            <option value="all">All regions</option>
+            <option value="asia">Asia</option>
+            <option value="europe">Europe</option>
+            <option value="south-america">South America</option>
+            <option value="africa">Africa</option>
+          </select>
+        </label>
+        <label>
+          Month
+          <select name="month">
+            <option value="all">Any month</option>
+            <option value="march">March</option>
+            <option value="may">May</option>
+            <option value="june">June</option>
+            <option value="august">August</option>
+            <option value="october">October</option>
+            <option value="november">November</option>
+          </select>
+        </label>
+        <label>
+          Country
+          <select name="country">
+            <option value="all">All countries</option>
+            <option value="nepal">Nepal</option>
+            <option value="ireland">Ireland</option>
+            <option value="peru">Peru</option>
+            <option value="iceland">Iceland</option>
+            <option value="vietnam">Vietnam</option>
+            <option value="morocco">Morocco</option>
+          </select>
+        </label>
+        <button class="button button-secondary" type="reset">Reset</button>
+      </form>
+
+      <p class="result-count" data-result-count aria-live="polite"></p>
+
+      <div class="trip-list" data-trip-list>
+        <article class="trip-card full-card" data-region="asia" data-country="nepal" data-month="october">
+          <img src="assets/images/mountaineering-455338_640.jpg" alt="A hiker walking down a mountain path">
+          <div>
+            <p class="card-kicker">Nepal - October</p>
+            <h2>Himalayan Highlands</h2>
+            <p>7-day trek | $1,250</p>
+            <p>Ancient temples, mountain villages, and sacred trails. Includes cultural performances in Kathmandu.</p>
+            <a class="text-link" href="contact.html">Ask about this hike</a>
+          </div>
+        </article>
+        <article class="trip-card full-card" data-region="europe" data-country="ireland" data-month="may">
+          <img src="assets/images/mountain-4533591_640.jpg" alt="A rocky mountain trail overlooking distant hills">
+          <div>
+            <p class="card-kicker">Ireland - May</p>
+            <h2>Coastal Cliffs</h2>
+            <p>3-day hike | $700</p>
+            <p>Dramatic seascapes and Gaelic folk music. Includes village pub meals and castle stays.</p>
+            <a class="text-link" href="contact.html">Ask about this hike</a>
+          </div>
+        </article>
+        <article class="trip-card full-card" data-region="south-america" data-country="peru" data-month="june">
+          <img src="assets/images/path-4353699_640.jpg" alt="A pale mountain path climbing toward a sharp stone peak">
+          <div>
+            <p class="card-kicker">Peru - June</p>
+            <h2>Andes Immersion</h2>
+            <p>5-day trek | $950</p>
+            <p>Inca ruins, Quechua food, and local artisan workshops in the Sacred Valley.</p>
+            <a class="text-link" href="contact.html">Ask about this hike</a>
+          </div>
+        </article>
+        <article class="trip-card full-card" data-region="europe" data-country="iceland" data-month="march">
+          <img src="assets/images/shubham-dhage-0bIx160leQ8-unsplash.jpg" alt="A hiking group crossing an icy wind-swept ridge">
+          <div>
+            <p class="card-kicker">Iceland - March</p>
+            <h2>Glacial Walks</h2>
+            <p>4-day trek | $1,100</p>
+            <p>Glacier safety, black-sand coastlines, hot springs, and evenings built around local food traditions.</p>
+            <a class="text-link" href="contact.html">Ask about this hike</a>
+          </div>
+        </article>
+        <article class="trip-card full-card" data-region="asia" data-country="vietnam" data-month="august">
+          <img src="assets/images/tourist-4400871_640.jpg" alt="A solo hiker on a quiet green forest road">
+          <div>
+            <p class="card-kicker">Vietnam - August</p>
+            <h2>Jungle Trails</h2>
+            <p>6-day trek | $880</p>
+            <p>Mountain villages, forest routes, herbal cooking, and local music in the northern highlands.</p>
+            <a class="text-link" href="contact.html">Ask about this hike</a>
+          </div>
+        </article>
+        <article class="trip-card full-card" data-region="africa" data-country="morocco" data-month="november">
+          <img src="assets/images/zoshua-colah-XLc-YibwAqc-unsplash.jpg" alt="A desert hiking scene with sandstone rock and blue sky">
+          <div>
+            <p class="card-kicker">Morocco - November</p>
+            <h2>Desert Routes</h2>
+            <p>5-day trek | $920</p>
+            <p>Atlas foothills, sandstone routes, Berber meals, and low-impact desert camps.</p>
+            <a class="text-link" href="contact.html">Ask about this hike</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-main">
+        <div class="footer-brand-block">
+          <a class="footer-logo-link" href="index.html" aria-label="Adventure Trails Hikes home">
+            <img class="footer-logo" src="assets/images/logo-adventure-trails-hikes-lockup.webp" alt="Adventure Trails Hikes">
+          </a>
+          <p>Guided cultural treks for adventurous, values-driven travelers.</p>
+        </div>
+        <div class="footer-columns">
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <h2>Explore</h2>
+            <a href="about.html">About</a>
+            <a href="hikes.html">Hikes</a>
+            <a href="sustainability.html">Eco Promise</a>
+            <a href="gallery.html">Gallery</a>
+          </nav>
+          <div class="footer-contact">
+            <h2>Start Planning</h2>
+            <p>Questions, bookings, volunteer ideas, or press requests.</p>
+            <a class="footer-cta" href="contact.html">Contact the Team</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Adventure Trails Hikes</span>
+        <span>Small-group cultural trekking, built with local guides.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

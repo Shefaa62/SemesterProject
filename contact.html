@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Adventure Trails Hikes to ask a question, register for a tour, volunteer, or make a press inquiry.">
+  <title>Contact | Adventure Trails Hikes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <a class="brand brand-logo-link" href="index.html" aria-label="Adventure Trails Hikes home">
+      <img class="brand-mark-img" src="assets/images/logo-adventure-trails-hikes-mark.webp" alt="">
+      <span class="brand-name">Adventure Trails Hikes</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span></span><span></span><span></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
+    <nav class="site-nav" id="site-nav" data-nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="hikes.html">Hikes</a>
+      <a href="sustainability.html">Sustainability</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="nav-cta">Get Started</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-intro">
+      <p class="eyebrow">Let's plan your journey</p>
+      <h1>Ask a question, register for a tour, or get involved.</h1>
+      <p>Tell us what kind of route you are imagining and our trip team will help you find the right fit.</p>
+    </section>
+
+    <section class="section no-top contact-layout">
+      <form class="contact-form" data-contact-form novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" required>
+        </div>
+        <div class="form-row">
+          <label for="interest">Interest</label>
+          <select id="interest" name="interest" required>
+            <option value="">Choose one</option>
+            <option>Booking a Hike</option>
+            <option>Volunteering</option>
+            <option>Press Inquiry</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-row full">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <p class="form-status" data-form-status aria-live="polite"></p>
+        <button class="button button-primary" type="submit">Submit</button>
+      </form>
+
+      <aside class="contact-aside">
+        <div class="contact-card">
+          <p class="eyebrow">Contact details</p>
+          <ul>
+            <li><strong>Email</strong><a href="mailto:hello@adventuretrailshikes.example">hello@adventuretrailshikes.example</a></li>
+            <li><strong>Office</strong><span>Oslo field desk, remote-first trip team</span></li>
+            <li><strong>Response</strong><span>Within two business days</span></li>
+          </ul>
+        </div>
+        <div class="route-card">
+          <img src="assets/images/nature-6567542_640.jpg" alt="A mountain route with green trees and open sky">
+          <div>
+            <p class="eyebrow">Find us on the trail</p>
+            <h2>Small groups, remote starts, careful briefings.</h2>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-main">
+        <div class="footer-brand-block">
+          <a class="footer-logo-link" href="index.html" aria-label="Adventure Trails Hikes home">
+            <img class="footer-logo" src="assets/images/logo-adventure-trails-hikes-lockup.webp" alt="Adventure Trails Hikes">
+          </a>
+          <p>Guided cultural treks for adventurous, values-driven travelers.</p>
+        </div>
+        <div class="footer-columns">
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <h2>Explore</h2>
+            <a href="about.html">About</a>
+            <a href="hikes.html">Hikes</a>
+            <a href="sustainability.html">Eco Promise</a>
+            <a href="gallery.html">Gallery</a>
+          </nav>
+          <div class="footer-contact">
+            <h2>Start Planning</h2>
+            <p>Questions, bookings, volunteer ideas, or press requests.</p>
+            <a class="footer-cta" href="contact.html">Contact the Team</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Adventure Trails Hikes</span>
+        <span>Small-group cultural trekking, built with local guides.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
